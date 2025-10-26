@@ -1,0 +1,33 @@
+.app-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s ease;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #003b8e;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #004aad;
+  border: 2px solid #004aad;
+}
+
+.btn.ghost:hover {
+  background: #004aad;
+  color: white;
+}
